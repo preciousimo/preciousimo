@@ -41,11 +41,3 @@
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Preciousimo&show_icons=true&theme=tokyonight" alt="Preciousimo" />
   <img width="48%" src="https://streak-stats.demolab.com/?user=preciousimo&theme=tokyonight&card_width=467&card_height=195" alt="Precious's GitHub streak" />
 </p>
-
----
-
-## 💬 Connect Protocol
-
-- 💼 **LinkedIn**: [Precious Imoniakemu](https://www.linkedin.com/in/precious-imoniakemu-80654b271/)
-- 🐦 **X (Twitter)**: [@preciousimo2](https://x.com/preciousimo2)
-- 📸 **Instagram**: [@precious_imo](https://www.instagram.com/precious_imo/)
