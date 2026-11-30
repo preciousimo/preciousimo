@@ -6,17 +6,6 @@
 
 ---
 
-## 🧰 The System Stack
-
-**Languages:** TypeScript, Python, JavaScript  
-**Backend:** NestJS, Django, FastAPI  
-**Frontend & mobile:** React, Next.js, React Native, Tailwind CSS  
-**Cloud & infrastructure:** AWS, Docker, Terraform  
-**Data:** PostgreSQL, Redis  
-**AI:** LangChain, OpenAI
-
----
-
 ## 📈 System Diagnostics (GitHub Metrics)
 
 <p align="center">
