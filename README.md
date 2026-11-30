@@ -1,17 +1,43 @@
-# Hi, I'm Precious Imoniakemu
+# ⚡ Precious Imoniakemu - ONE DAY FULL (w-o-n-d-e-r-f-u-l)
 
-I’m a software engineer working across backend development, cloud infrastructure, and AI-powered applications.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F2FE&width=465&lines=Cloud+Architect;Software+Engineer;AI+Agent+Orchestration" alt="Typing SVG[...]" />
+</p>
 
-## Technologies
+---
 
-**Languages:** TypeScript, Python, JavaScript  
-**Backend:** NestJS, Django, FastAPI  
-**Frontend:** React, Next.js, React Native, Tailwind CSS  
-**Cloud & data:** AWS, Docker, Terraform, PostgreSQL, Redis  
-**AI:** LangChain, OpenAI
+## 🧰 The System Stack
 
-## GitHub
+### Backend & Languages
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=preciousimo&show_icons=true&hide_border=true&theme=tokyonight)
+### Frontend & Mobile
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-[Browse my repositories](https://github.com/preciousimo?tab=repositories)
+### Cloud, DevOps & Databases
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+
+### AI, Vector & Search
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3A?style=for-the-badge&logo=chainlink&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+---
+
+## 📈 System Diagnostics (GitHub Metrics)
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Preciousimo&show_icons=true&theme=tokyonight" alt="Preciousimo" />
+  <img width="48%" src="https://streak-stats.demolab.com/?user=preciousimo&theme=tokyonight&card_width=467&card_height=195" alt="Precious's GitHub streak" />
+</p>
