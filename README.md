@@ -4,21 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F2FE&width=465&lines=AWS+%26+Cloud+Architect;Full-Stack+Engineer;AI+Agent+Orchestration" alt="Typing SVG" />
 </p>
 
-```json
-❯ ./precious --telemetry
-{
-  "status": "ONLINE",
-  "specialties": ["AWS Architecture", "Full-Stack Engineering", "Multi-Agent Systems"],
-  "architecture": "Event-Driven / Event-Sourced / Serverless",
-  "current_stack": {
-    "backend": ["NestJS", "Django", "TypeScript", "Python", "FastAPI"],
-    "frontend": ["React", "Next.js", "React Native", "Tailwind CSS"],
-    "cloud": ["AWS Lambda/ECS/S3/RDS", "Docker", "Terraform", "CI/CD"],
-    "ai_agents": ["LangChain", "CrewAI", "LlamaIndex", "Semantic Kernel"]
-  }
-}
-```
-
 ---
 
 ## 🧰 The System Stack
@@ -64,8 +49,3 @@
 - 💼 **LinkedIn**: [Precious Imoniakemu](https://www.linkedin.com/in/precious-imoniakemu-80654b271/)
 - 🐦 **X (Twitter)**: [@preciousimo2](https://x.com/preciousimo2)
 - 📸 **Instagram**: [@precious_imo](https://www.instagram.com/precious_imo/)
-
----
-<p align="center">
-  <sub>built with precision · deployed with intent</sub>
-</p>
